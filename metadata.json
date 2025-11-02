@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Studio",
+  "description": "An intuitive web application that allows you to upload photos and use AI to edit them with simple text prompts. See your original and AI-edited images side-by-side.",
+  "requestFramePermissions": []
+}
